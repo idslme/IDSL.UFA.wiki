@@ -1,0 +1,31 @@
+## Isotopic Profile DataBase (IPDB)
+
+IDSL.UFA requires a library of calculated isotopic profiles (**IPDB**) to efficiently annotate chromatographic peaks with molecular formulas. **IPDB** libraries can be saved and re-used in similar workflows which is also necessary for consistency in population-size studies.
+Generally, **IPDB** objects are R lists consisting of eight primary objects including:
+
+**logIPDB**: Parameters used to create the **IPDB** object
+
+**AggregatedList**: A list of rounded mass and IDs
+
+**MassMAIso**: A vector of mass of the most abundant isotopologues
+
+**MolecularFormulaDB**: A list of 1) a vector elements used in the molecular ions and 2) a matrix of stacked vectorized molecular ions
+
+**IsotopicProfile**: A list of theoretical isotopic profiles
+
+**R<sup>13</sup>C**: A vector of theoretical R<sup>13</sup>C values
+
+**IndexMAIso**: A vector of indices of the most abundant isotopologues in the isotopic profiles
+
+**IPsize**: A vector of number of isotopologues in the isotopic profiles
+
+#
+We updated the **IPDB** structure for faster performance after v1.5 and older IPDBs do not work with IDSL.UFA version >= 1.5. We generated IPDBs consistent with IDSL.UFA >= 1.5 for [**blood exposome**](https://bloodexposome.org/#/dashboard), [**EPA CompTox chemicals dashboard**](https://comptox.epa.gov/dashboard/), [**FDA substance registry**](https://www.fda.gov/industry/fda-data-standards-advisory-board/structured-product-labeling-resources), [**IDSL.Exposome**](https://chemcor.idsl.site/exposomechemicals/), [**LIPID MAPS**](https://www.lipidmaps.org/), [**RefMet**](https://metabolomicsworkbench.org/databases/refmet/index.php) and [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) databases in positive and negative modes. These **IPDB** libraries can be accessed using this [**link**](https://zenodo.org/record/7065107/files/IPDB_v1.5.zip?download=1) and this link for [**PubChem IPDB**](https://zenodo.org/record/7065107/files/PubChem07092021.zip?download=1). These **IPDB** libraries were generated presuming occurance of c("**[M+H]<sup>+</sup>**", "**[M+Na]<sup>+</sup>**", "**[M-H<sub>2</sub>O+H]<sup>+</sup>**") and c("**[M-H]<sup>-</sup>**", "**[M-H<sub>2</sub>O-H]<sup>-</sup>**") ionization pathways in positive and negative modes, respectively. Therefore, numbers of molecular formula ions in IPDBs are roughly a factor of the number of ionization pathways multiplied by the number of intact molecular formulas. Non-carbon-containing compounds are excluded from IPDBs since IDSL.IPA cannot detect non-carbon-containing compounds in the first place.
+
+
+**Tip:** In case, molecular formula ions used in an **IPDB** are needed the following command can be used:
+
+	 Elements <- IPDB[["MolecularFormulaDB"]][["Elements"]]
+	 MolVecMat <- IPDB[["MolecularFormulaDB"]][["MolecularFormulaMatrix"]]
+	 Molecular_Formulas_IPDB <- IDSL.UFA::hill_molecular_formula_printer(Elements, MolVecMat, number_processing_threads = 1)
+
