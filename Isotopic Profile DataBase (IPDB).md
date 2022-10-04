@@ -21,7 +21,7 @@ IDSL.UFA requires a library of calculated isotopic profiles (**IPDB**) to effici
 
 **IPsize**: A vector of number of isotopologues in the isotopic profiles 
 
-## IPDBs From a Enumerated Chemical Space
+## IPDBs From an Enumerated Chemical Space
 In many instances, a chemical space for an analysis can be predicted with sample preparation and instrumental methods. When boundaies of a chemical space is known, the chemical space can be generated using the `enumerated_chemical_space` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) to detect **unknown molecular formulas**. The vast enumerated chemical space can be optimized with four intelligent molecular formula prioritization rules and also allows applying more user-defined conditional rules to further optimize the enumeration.
 
 

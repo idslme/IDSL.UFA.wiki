@@ -1,1 +1,1 @@
-<img src='https://github.com/idslme/IDSL.UFA/blob/main/UFA_educational_files/NDCS_RCS/NDCS_RCS.PNG?raw=true' width="1000px" align="center" />
+<img src='https://github.com/idslme/IDSL.UFA/blob/main/UFA_educational_files/NDCS_RCS/NDCS_RCS.png?raw=true' width="1000px" align="center" />
