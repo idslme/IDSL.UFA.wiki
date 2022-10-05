@@ -1,0 +1,1 @@
+<img src='https://github.com/idslme/IDSL.UFA/blob/main/UFA_educational_files/Peak_Spacing_Intensity_Cutoff/Peak_Spacing_Intensity_Cutoff.PNG?raw=true' width="1000px" align="center" />
