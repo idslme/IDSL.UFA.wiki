@@ -31,8 +31,6 @@ IPDBs can be generated using the `formula_source` tab in the [UFA parameter spre
 ##
 **Tip:** In case, molecular formula ions used in an **IPDB** are needed the following command can be used:
 
-	 library(IDSL.UFA)
-	 ##
 	 Elements <- IPDB[["MolecularFormulaDB"]][["Elements"]]
 	 MolVecMat <- IPDB[["MolecularFormulaDB"]][["MolecularFormulaMatrix"]]
 	 Molecular_Formulas_IPDB <- IDSL.UFA::hill_molecular_formula_printer(Elements, MolVecMat, number_processing_threads = 1)
