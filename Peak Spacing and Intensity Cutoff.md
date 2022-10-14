@@ -9,4 +9,4 @@ The peak spacing (Da) parameter is defined to integrate **profile** theoretical 
 The intensity cutoff (%) parameter is defined to remove isotopologues below a cutoff which can not be detected naturally. Intensity cutoff is suggested to be adjusted according to the instrument sensitivity.
 
 ##
-Tip: To preserve profile isotopic profiles, `0` should be used for these two parameters.
+**Tip:** To preserve profile isotopic profiles, `0` should be used for these two parameters.
