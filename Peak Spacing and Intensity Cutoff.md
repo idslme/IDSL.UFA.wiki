@@ -10,3 +10,9 @@ The intensity cutoff (%) parameter is defined to remove isotopologues below a cu
 
 ##
 **Tip:** To preserve profile isotopic profiles, `0` should be used for these two parameters.
+
+## Citation
+Fakouri Baygi, S., Crimmins, B.S., Hopke, P.K. Holsen, T.M. [Comprehensive emerging chemical discovery: novel polyfluorinated compounds in Lake Michigan trout](https://pubs.acs.org/doi/10.1021/acs.est.6b01349). *Environmental Science and Technology*, **2016**, *50(17)*, 9460-9468.
+
+
+Fakouri Baygi, S., Fernando, S., Hopke, P.K., Holsen, T.M. and Crimmins, B.S. [Automated Isotopic Profile Deconvolution for High Resolution Mass Spectrometric Data (APGC-QToF) from Biological Matrices](https://pubs.acs.org/doi/10.1021/acs.analchem.9b03335). *Analytical chemistry*, **2019**, *91(24)*, 15509-15517.
