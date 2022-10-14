@@ -9,7 +9,7 @@ The peak spacing (Da) parameter is defined to integrate **continuum** theoretica
 The intensity cutoff (%) parameter is defined to remove isotopologues below a cutoff which can not be detected naturally. Intensity cutoff is suggested to be adjusted according to the instrument sensitivity.
 
 ##
-**Tip:** To preserve profile isotopic profiles, `0` should be used for these two parameters.
+**Tip:** To preserve continuum isotopic profiles, `0` should be used for these two parameters.
 
 ## Citation
 Fakouri Baygi, S., Crimmins, B.S., Hopke, P.K. Holsen, T.M. [Comprehensive emerging chemical discovery: novel polyfluorinated compounds in Lake Michigan trout](https://pubs.acs.org/doi/10.1021/acs.est.6b01349). *Environmental Science and Technology*, **2016**, *50(17)*, 9460-9468.
