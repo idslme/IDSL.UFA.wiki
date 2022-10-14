@@ -3,7 +3,7 @@ The peak spacing and intensity cutoff parameters are used to trim theoretical is
 <img src='https://github.com/idslme/IDSL.UFA/blob/main/UFA_educational_files/Peak_Spacing_Intensity_Cutoff/Peak_Spacing_Intensity_Cutoff.PNG?raw=true' width="1000px" align="center" />
 
 ## Peak spacing
-The peak spacing (Da) parameter is defined to integrate **profile** theoretical isotopic profile models into **centroid** theoretical isotopic profile models. This parameter attempts to regulate merging a cluster of adjacent isotopologues within the peak spacing window (Da) into one isotopologue. Peak spacing is suggested to be adjusted according to the instrument resolution.
+The peak spacing (Da) parameter is defined to integrate **continuum** theoretical isotopic profile models into **centroid** theoretical isotopic profile models. This parameter attempts to regulate merging a cluster of adjacent isotopologues within the peak spacing window (Da) into one isotopologue. Peak spacing is suggested to be adjusted according to the instrument resolution.
 
 ## Intensity cutoff
 The intensity cutoff (%) parameter is defined to remove isotopologues below a cutoff which can not be detected naturally. Intensity cutoff is suggested to be adjusted according to the instrument sensitivity.
