@@ -6,7 +6,7 @@ IDSL.UFA requires a library of calculated isotopic profiles (**IPDB**) to effici
 
 **MassMAIso**: A vector of mass of the most abundant isotopologues
 
-**MolecularFormulaDB**: A list of 1) a vector elements used in the molecular ions and 2) a matrix of stacked vectorized molecular ions
+**MolecularFormulaDB**: A list of two variables which include: 1) a vector elements used in the molecular ions and 2) a matrix of stacked vectorized molecular ions
 
 **IsotopicProfile**: A list of theoretical isotopic profiles
 
@@ -14,7 +14,9 @@ IDSL.UFA requires a library of calculated isotopic profiles (**IPDB**) to effici
 
 **IndexMAIso**: A vector of indices of the most abundant isotopologues in the isotopic profiles
 
-**IPsize**: A vector of number of isotopologues in the isotopic profiles 
+**IPsize**: A vector of number of isotopologues in the isotopic profiles
+
+There are two approaches embdded in the IDSL.UFA workflow to generate **IPDB**s:
 
 ## IPDBs from Enumerated Chemical Spaces
 In many instances, a chemical space for an analysis can be predicted with sample preparation and instrumental methods. When boundaries of a chemical space is known, the chemical space can be generated using the `enumerated_chemical_space` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) to detect unknown molecular formulas. The vast enumerated chemical space can be optimized with four intelligent molecular formula prioritization rules and additional user-defined conditional rules. An IPDB can cover up to 10<sup>8</sup> molecular formulas from a chemical space. Prior to performing a complete chemical space enumeration, IDSL.UFA attempts to measure required time for iteration loops to prevent memory overflow.
