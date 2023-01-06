@@ -6,4 +6,4 @@ Number of Detected Chromatogram Scan (NDCS) and Ratio of Chromatogram Scan (RCS)
 NDCS counts chromatogram scans that match complete isotopic profile models on experimental spectra. NDCS can be used to prevent random matching of isotopologues from various chromatogram scans. The greater NDCS values indicate more individual chromatogram scans matched the isotopic profile ensembles.
 
 ## Ratio of Chromatogram Scan (RCS)
-RCS is a chromagraphic representation of NDCS. When a chromatographic peak only has a few chromatogram scans, RCS can be used to evaluate matching an isotopic profile model better than NDCS.
+RCS is a chromatographic representation of NDCS. When a chromatographic peak only has a few chromatogram scans with compelete isotopic profile match, RCS can be used to evaluate matching an isotopic profile model better than NDCS.
