@@ -1,4 +1,4 @@
-IDSL.UFA, IDSL.SUFA, IDSL.UFAx, and IDSL.FSA can process adduct types defined as [*Coeff*M+**gainFormula**-**lossFormula**]<sup>+/-charge</sup>, where **gainFormula** and **lossFormula** should be complete molecular formulas compatible with IUPAC molecular formula notation system. IDSL.UFA can also generate IPDBs with multiple charged adduct types through the parameter **FS0005** in the `formula_source` tab of the [parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx).
+IDSL.UFA, IDSL.SUFA, IDSL.UFAx, and IDSL.FSA can process adduct types defined as [*Coeff*M+**gainFormula**-**lossFormula**]<sup>+/-charge</sup>, where **gainFormula** and **lossFormula** should be complete molecular formulas compatible with IUPAC molecular formula notation system. IDSL.UFA can also generate IPDBs with multiple charged adduct types through the parameter **FS0006** in the `formula_source` tab of the [parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx).
 
 
 ## Ionization Charge
