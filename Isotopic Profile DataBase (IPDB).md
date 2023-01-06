@@ -1,5 +1,5 @@
 
-**NOTE: IDSL.UFA v1.8 require updated IPDBs**
+**NOTE: IDSL.UFA v1.8 requires new IPDBs with the new structure**
 
 IDSL.UFA requires a library of calculated isotopic profiles (**IPDB**) to efficiently annotate chromatographic peaks with molecular formulas. **IPDB** libraries can be saved and re-used in similar workflows which is also necessary for consistency in population-size studies. Generally, **IPDB** objects are R lists consisting of eight primary objects including:
 
