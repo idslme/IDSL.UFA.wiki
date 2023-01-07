@@ -1,5 +1,5 @@
 <!-- badges: start -->
-[![DOI](https://zenodo.org/badge/140601694.svg)](https://zenodo.org/record/7065107#.YxvObaHMK70)
+[![DOI](https://zenodo.org/badge/140601694.svg)](https://zenodo.org/record/7512923#.Y7m8R9XMJPY)
 <!-- badges: end -->
 
 IDSL.UFA incorporates a function to extract molecular formulas from the [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) database. This function can be called through below commands.
@@ -14,7 +14,7 @@ The PubChem database contain very complex formulas that are not detectable in co
 2. 35 <= monoisotopic mass <= 1250
 3. Maximum number of individual elements (not atoms) in a molecular formulas <= 7
 
-The current PubChem IPDBs include 6,426,480 and 10,726,600 molecular formula ions in negative and positive modes, respectively.
+The current PubChem IPDBs include 6,426,480 and 10,733,725 molecular formula ions in negative and positive modes, respectively.
 
 ## Post library molecular formula matching
-In addition to [**positive and negative IPDBs from the PubChem molecular formula database**](https://zenodo.org/record/7065107/files/PubChem07092021.zip?download=1), a database of frequency of molecular formulas in the [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) molecular formula database was generated using the `molecular_formula_library_generator` module and provided in this [**link**](https://zenodo.org/record/7065107/files/PubChem_MolecularFormula_Freq_Database.Rdata?download=1). When ionization pathways of the analytical platform (e.g. c("[M]+", "[M+H]+", "[M+Na]+")) is known, intact molecular formulas can be obtained and then check its presence and frequency in the [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) molecular formula database. Molecular formula database search can be activated through PARAM0025-PARAM0027 in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) for individual file annotations.
+In addition to [**positive and negative IPDBs from the PubChem molecular formula database**](https://zenodo.org/record/7512923/files/IPDB_PubChem_v1.8.zip?download=1), a database of frequency of molecular formulas in the [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) molecular formula database was generated using the `molecular_formula_library_generator` module and provided in this [**link**](https://zenodo.org/record/7512923/files/PubChem_Molecular_Formula_Freq.Rdata?download=1). When ionization pathways of the analytical platform (e.g. c("[M]+", "[M+H]+", "[M+Na]+")) is known, intact molecular formulas can be obtained and then check its presence and frequency in the [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) molecular formula database. Molecular formula database search can be activated through PARAM0025-PARAM0027 in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) for individual file annotations.
