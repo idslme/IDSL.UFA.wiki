@@ -8,7 +8,7 @@ IDSL.UFA incorporates a function to extract molecular formulas from the [**PubCh
 	
 ***path*** is a location to store molecular formulas from [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) in the `.txt` format.
 
-The PubChem database contain very complex formulas that are not detectable in common mass spectrometry analyses, therefore, to generate efficient negative and positive IPDBs a number of filters were applied to eliminate these complex formulas and mitigate the size of IPDBs including:
+The PubChem database contains very complex formulas that are not detectable in common mass spectrometry analyses, therefore, to generate efficient negative and positive IPDBs a number of filters were applied to eliminate these complex formulas and mitigate the size of IPDBs including:
 
 1. Excluded non-carbon containing formulas
 2. 35 <= monoisotopic mass <= 1250

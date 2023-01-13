@@ -26,8 +26,8 @@ IDSL.UFA allows users to customize intensity cutoff for each individual molecula
 
 Likewise, to preserve only <sup>13</sup>C isotopologues in carbon-containing compounds:
 
-	if (c > 10) {
-		min(c(c, 10))
+	if (c < 10) { # 'c' represents number of carbon atoms
+		c
 	} else {
 		10
 	}
