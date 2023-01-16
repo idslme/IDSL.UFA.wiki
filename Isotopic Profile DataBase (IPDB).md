@@ -44,7 +44,7 @@ Follow these steps to generate an IPDB from a list of known molecular formulas
 
 IPDBs can be generated using the `formula_source` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) when a number of suspect molecular formulas are avialable. This IPDB generation approach allows including **Retention Time** values for a narrower screening using a retention time tolerance in addition to isotopic profile screening. Additioanlly, we generated IPDBs consistent with IDSL.UFA >= 1.8 for molecular formulas of the following databases.
 
-1. [**blood exposome**](https://bloodexposome.org/#/dashboard)
+1. [**Blood exposome**](https://bloodexposome.org/#/dashboard)
 2. [**EPA CompTox chemicals dashboard**](https://comptox.epa.gov/dashboard)
 3. [**FDA substance registry**](https://www.fda.gov/industry/fda-data-standards-advisory-board/structured-product-labeling-resources)
 4. [**IDSL.Exposome**](https://chemcor.idsl.site/exposomechemicals/)
