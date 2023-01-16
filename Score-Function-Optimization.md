@@ -1,1 +1,0 @@
-Formula assignments requires use of a identification ranking score which needs to be computed using a set of positive weights. To optimize these weights, we can use a set of highest quality annotations using authentic standards. 

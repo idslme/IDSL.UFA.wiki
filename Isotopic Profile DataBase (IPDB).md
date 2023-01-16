@@ -1,7 +1,7 @@
 
 **NOTE: IDSL.UFA v1.8 requires new IPDBs with the new structure**
 
-IDSL.UFA depends on pre-calculated **I**sotopic **P**rofile **D**ata**B**ases (**IPDB**) to efficiently annotate chromatographic peaks with molecular formulas. **IPDB** libraries can be saved and re-used in similar workflows which is also necessary for consistency in population-size studies. Generally, **IPDB** objects are R lists consisting of eight primary objects including:
+The annotation step in the IDSL.UFA software package depends on pre-calculated **I**sotopic **P**rofile **D**ata**B**ases (**IPDB**) to efficiently annotate chromatographic peaks with molecular formulas. **IPDB** libraries can be saved and re-used in similar workflows which is also necessary for consistency in population-size studies. Generally, **IPDB** objects are R lists consisting of eight primary objects including:
 
 **logIPDB**: Parameters used to create the **IPDB** object
 
@@ -42,11 +42,21 @@ Follow these steps to generate an IPDB from a list of known molecular formulas
 [![DOI](https://zenodo.org/badge/140601694.svg)](https://zenodo.org/record/7512923#.Y7m7ztXMJPZ)
 <!-- badges: end -->
 
-IPDBs can be generated using the `formula_source` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) when a number of suspect molecular formulas are avialable. This IPDB generation approach allows including **Retention Time** values for a narrower screening using a retention time tolerance in addition to isotopic profile screening. Additioanlly, we generated IPDBs consistent with IDSL.UFA >= 1.8 for [**blood exposome**](https://bloodexposome.org/#/dashboard), [**EPA CompTox chemicals dashboard**](https://comptox.epa.gov/dashboard/), [**FDA substance registry**](https://www.fda.gov/industry/fda-data-standards-advisory-board/structured-product-labeling-resources), [**IDSL.Exposome**](https://chemcor.idsl.site/exposomechemicals/), [**LIPID MAPS**](https://www.lipidmaps.org/), [**RefMet**](https://metabolomicsworkbench.org/databases/refmet/index.php) and [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) databases in positive and negative modes. These **IPDB** libraries can be accessed using this [**link**](https://zenodo.org/record/7512923/files/IPDB_v1.8.zip?download=1) and this link for [**PubChem IPDB**](https://zenodo.org/record/7512923/files/IPDB_PubChem_v1.8.zip?download=1). These **IPDB** libraries were generated presuming occurance of c("**[M+H]<sup>+</sup>**", "**[M+Na]<sup>+</sup>**", "**[M-H<sub>2</sub>O+H]<sup>+</sup>**") and c("**[M-H]<sup>-</sup>**", "**[M-H<sub>2</sub>O-H]<sup>-</sup>**") ionization pathways in positive and negative modes, respectively. Therefore, numbers of molecular formula ions in IPDBs are approximately a factor of the number of ionization pathways multiplied by the number of intact molecular formulas. Non-carbon-containing compounds are excluded from IPDBs since IDSL.IPA cannot detect non-carbon-containing compounds in the first place.
+IPDBs can be generated using the `formula_source` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx) when a number of suspect molecular formulas are avialable. This IPDB generation approach allows including **Retention Time** values for a narrower screening using a retention time tolerance in addition to isotopic profile screening. Additioanlly, we generated IPDBs consistent with IDSL.UFA >= 1.8 for molecular formulas of the following databases.
+
+1. [**blood exposome**](https://bloodexposome.org/#/dashboard)
+2. [**EPA CompTox chemicals dashboard**](https://comptox.epa.gov/dashboard)
+3. [**FDA substance registry**](https://www.fda.gov/industry/fda-data-standards-advisory-board/structured-product-labeling-resources)
+4. [**IDSL.Exposome**](https://chemcor.idsl.site/exposomechemicals/)
+5. [**LIPID MAPS**](https://www.lipidmaps.org/)
+6. [**RefMet**](https://metabolomicsworkbench.org/databases/refmet/index.php)
+7. [**PubChem**](https://pubchem.ncbi.nlm.nih.gov/) databases
+
+These **IPDB** libraries can be accessed using this [**link**](https://zenodo.org/record/7512923#.Y7m7ztXMJPZ) for positive and negative modes. These **IPDB** libraries were generated presuming occurance of c("**[M+H]<sup>+</sup>**", "**[M+Na]<sup>+</sup>**", "**[M-H<sub>2</sub>O+H]<sup>+</sup>**") and c("**[M-H]<sup>-</sup>**", "**[M-H<sub>2</sub>O-H]<sup>-</sup>**") ionization pathways in positive and negative modes, respectively. Therefore, numbers of molecular formula ions in IPDBs are approximately a factor of the number of ionization pathways multiplied by the number of intact molecular formulas. Non-carbon-containing compounds are excluded from IPDBs since IDSL.IPA cannot detect non-carbon-containing compounds in the first place.
 
 Follow these steps to generate an IPDB from a list of known molecular formulas
 
-1. Prepare the list of molecular formulas in a file with .csv/.xlsx/.txt format in one column. The .csv/.xlsx files may have a second column for retention time values in minutes to match peaks using retention times as well. Do not use headers for the .csv/.xlsx files.
+1. Prepare the list of molecular formulas in a file with *.csv/.xlsx/.txt* format in one column. The *.csv/.xlsx* files may have a second column for retention time values in minutes to match peaks using retention times as well. Do not use headers for the .csv/.xlsx files.
 
 2. Select the parameters in the `formula_source` tab in the [UFA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.UFA/main/UFA_parameters.xlsx)
 
@@ -54,3 +64,9 @@ Follow these steps to generate an IPDB from a list of known molecular formulas
 
 4. Run this command in R or Rstudio console or terminal: `IDSL.UFA::UFA_workflow("Address of the UFA parameter spreadsheet")`
 
+###
+There are more databases to extract molecular formulas and create your own IPDBs based on your analyses' needs. For example, We recommend following known sources of molecular formula for human specimens.
+
+1. [**MeSH Database:**](https://pubchem.ncbi.nlm.nih.gov/source/11939) NLM - MeSH ontology and linked compunds in the PubChem database.
+
+2. [**PubChem CID-PMID**](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-PMID.gz)
