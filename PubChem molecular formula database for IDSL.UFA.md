@@ -11,8 +11,8 @@ IDSL.UFA incorporates a function to extract molecular formulas from the [**PubCh
 The PubChem database contains very complex formulas that are not detectable in common mass spectrometry analyses, therefore, to generate efficient negative and positive IPDBs a number of filters were applied to eliminate these complex formulas and mitigate the size of IPDBs including:
 
 1. Excluded non-carbon containing formulas
-2. 35 <= monoisotopic mass <= 1250
-3. Maximum number of individual elements (not atoms) in a molecular formulas <= 7
+2. **35** <= monoisotopic mass <= **1250**
+3. Maximum number of individual elements (not atoms) in a molecular formulas <= **7**
 
 The current PubChem IPDBs include 6,426,480 and 10,733,725 molecular formula ions in negative and positive modes, respectively.
 
