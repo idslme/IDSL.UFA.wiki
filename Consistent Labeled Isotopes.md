@@ -1,4 +1,4 @@
-In addition to naturally distributed isooptes, the IDSL.UFA and IDSL.SUFA workflows are designed to deconvolute molecular formulas and calculate isotopic profiles for the following labelled isotopes. The IDSL.UFA and IDSL.SUFA workflows assume an abundance of **1** for these labeled isotopes when calculating the isotopic profiles. This means that the contribution of the labeled atoms is limited to the mass of the isotopologues, and they do not affect the overall abundance of the molecular species.
+In addition to the naturally occurring isotopes, the IDSL.UFA and IDSL.SUFA workflows are also designed to deconvolute molecular formulas and calculate isotopic profiles for the following labeled isotopes. The IDSL.UFA and IDSL.SUFA workflows assume an abundance of **1** for these labeled isotopes when calculating the isotopic profiles. This means that the contribution of the labeled atoms is limited to the mass of the isotopologues, and they do not affect the overall abundance of the molecular species.
 
 
 |**Labeled Isotope**| **Mass** |
