@@ -1,8 +1,9 @@
-The IDSL.UFA and IDSL.SUFA workflows are consistent with the following isotope labels to deconvolute molecular fromulas and calculate isotopic profiles. Please note these workflows assume an abundance of **1** to calculate the isotopic profiles and labelled atoms only contribute to the mass of isotopologues.
+In addition to naturally distributed isooptes, the IDSL.UFA and IDSL.SUFA workflows are designed to deconvolute molecular formulas and calculate isotopic profiles for the following labelled isotopes. The IDSL.UFA and IDSL.SUFA workflows assume an abundance of **1** for these labeled isotopes when calculating the isotopic profiles. This means that the contribution of the labeled atoms is limited to the mass of the isotopologues, and they do not affect the overall abundance of the molecular species.
+
 
 |**Labeled Isotope**| **Mass** |
 |----------------|---------------|
-|**[12]C** | 12 |
+|**[12]C** | 12.000000000000 |
 |**[13]C** | 13.003354835336 |
 |**[2]H** | 2.014101777844 |
 |**D** | 2.014101777844 |

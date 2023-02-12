@@ -12,7 +12,7 @@ The intensity cutoff (%) parameter is defined to remove isotopologues below a cu
 **Tip:** To preserve continuum isotopic profiles, `0` should be used for the **peak spacing** and **intensity cutoff** parameters.
 
 ## Customized intensity cutoff
-IDSL.UFA allows users to customize intensity cutoff for each individual molecular formula to get the most realistic isotopic profiles for a batch of molecular formulas with various elemental compositions. For example, to preserve <sup>13</sup>C, <sup>34</sup>S, and <sup>30</sup>Si isotoplogues in sulfonated/siliconated compounds, you may use the following piece of script:
+IDSL.UFA allows users to customize intensity cutoff for each individual molecular formula to get the most realistic isotopic profiles for a batch of molecular formulas with various elemental compositions. For example, to preserve <sup>13</sup>C, <sup>34</sup>S, and <sup>30</sup>Si isotopologues in sulfonated/siliconated compounds, you may use the following piece of script:
 
 	if (s>0 & si>0) {
 		min(c(c, 5, si*3, s*4))
@@ -24,7 +24,7 @@ IDSL.UFA allows users to customize intensity cutoff for each individual molecula
 		min(c(c, 5))
 	}
 
-Likewise, to preserve only <sup>13</sup>C isotopologues in carbon-containing compounds:
+Likewise, to preserve only <sup>13</sup>C isotopologues for carbon-containing compounds:
 
 	if (c < 10) { # 'c' represents number of carbon atoms
 		c
