@@ -20,5 +20,5 @@ In addition to the naturally occurring isotopes, the IDSL.UFA and IDSL.SUFA work
 
 For instance, try `[13]C2C10[37]Cl4Cl2O6` using [IDSL.SUFA](https://github.com/idslme/IDSL.SUFA):
 
-	IDSL.SUFA::Isotopic_Profile <- isotopic_profile_molecular_formula_feeder(molecular_formula = "[13]C2C10[37]Cl4Cl2O6",
+	Isotopic_Profile <- IDSL.SUFA::isotopic_profile_molecular_formula_feeder(molecular_formula = "[13]C2C10[37]Cl4Cl2O6",
 										 IonPathway = "[M]-")
